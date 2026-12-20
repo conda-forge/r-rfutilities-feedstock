@@ -3,7 +3,7 @@
 
 package:
   name: r-rfutilities
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 20f72104157fbd86e25be0ce9a49a1c82f4e26fdb91cdab10a2cf7617bdddcaa
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
